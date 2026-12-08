@@ -1,0 +1,20 @@
+{
+  "name": "mzl_init",
+  "package": "mzl-init",
+  "version": "1.0.0",
+  "title": "مكتبة mzl_init للغة APL",
+  "description": "مكتبة mzl_init للغة APL. كلمات عربية للغة APL تلف حزمة mzl_init.",
+  "entry": "mzl_init_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mzl-init"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mzl_init"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mzl_init"
+}

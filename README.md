@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة mzl_init للغة APL
 
 مكتبة mzl_init للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mzl_init`.
